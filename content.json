@@ -141,6 +141,21 @@
   ],
   "productos": [
     {
+      "id": "apple-iphone-14-pro-128gb",
+      "marca": "APPLE",
+      "modelo": "iPhone 14 Pro 128GB negro",
+      "categoria": "celular",
+      "memoria": "128 GB · Batería 80%",
+      "uso": "Con templado, fundas y cargador · Acepta permutas",
+      "precio": 750000,
+      "foto": "img/apple-iphone-14-pro-128gb.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Color negro espacial, 128 GB, condición de batería 80%. Incluye vidrio templado, fundas y cargador con cabezal. Recibimos permutas."
+    },
+    {
       "id": "google-pixel-9-pro-xl-128gb",
       "marca": "GOOGLE",
       "modelo": "Pixel 9 Pro XL 128GB negro (en caja)",
