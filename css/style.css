@@ -56,11 +56,17 @@ button{font:inherit;color:inherit}
 .brand:hover .logo{transform:rotate(-8deg) scale(1.06);border-color:var(--y)}
 .logo img{width:30px;height:30px}
 .brand-name{font-family:var(--display);font-weight:800;font-size:20px;letter-spacing:.14em}
-.nav-links{display:flex;gap:4px}
-.nav-links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px;position:relative;transition:color .2s}
+.nav-links{display:flex;gap:8px;align-items:center}
+.nav-links a{text-decoration:none;color:var(--text);font-weight:700;font-size:15px;padding:9px 16px;border-radius:999px;white-space:nowrap;position:relative;background:var(--card);border:1px solid var(--line);transition:color .2s,border-color .2s,background .2s}
 .nav-links a::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:2px;background:var(--y);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
-.nav-links a:hover{color:var(--text)}
-.nav-links a:hover::after{transform:scaleX(1)}
+.nav-links a:hover{color:var(--y);border-color:rgba(255,196,0,.55);background:var(--y-soft)}
+.nav-links a.nav-dest{color:var(--y);border-color:var(--y);background:var(--y-soft);display:inline-flex;align-items:center;gap:8px}
+.nav-links a.nav-dest:hover{background:var(--y);color:var(--ink)}
+.nav-new{font-family:var(--mono);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--y);color:var(--ink);padding:2px 7px;border-radius:999px}
+.nav-links a.nav-dest:hover .nav-new{background:var(--ink);color:var(--y)}
+.nav-srv-mob{display:none;text-decoration:none;font-weight:700;font-size:14px;color:var(--ink);background:var(--y);padding:9px 14px;border-radius:999px;white-space:nowrap}
+@media (max-width:1240px) and (min-width:901px){.nav-links{gap:5px}.nav-links a{padding:8px 11px;font-size:14px}.nav-new{display:none}}
+.nav-links a::after{display:none}
 .nav-actions{display:flex;align-items:center;gap:10px}
 .cart-btn{position:relative;width:46px;height:46px;border-radius:12px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;cursor:pointer;transition:border-color .2s}
 .cart-btn:hover{border-color:var(--y);color:var(--y)}
@@ -357,10 +363,12 @@ select{height:48px;padding:0 40px 0 14px;border-radius:12px;background:var(--car
   .ig-grid{grid-template-columns:repeat(2,1fr)}
   .nav-links{position:fixed;top:106px;left:0;right:0;flex-direction:column;gap:0;padding:12px 16px 20px;background:rgba(10,10,11,.97);border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;pointer-events:none;transition:all .3s var(--ease)}
   .nav-links.open{transform:none;opacity:1;pointer-events:auto}
-  .nav-links a{padding:14px 8px;font-size:17px;border-bottom:1px solid var(--line2)}
+  .nav-links a{padding:14px 8px;font-size:17px;border:0;border-bottom:1px solid var(--line2);border-radius:0;background:none}
+  .nav-links a.nav-dest{border:0;border-bottom:1px solid var(--line2);background:none}
   .nav-links a::after{display:none}
   .menu-btn{display:flex}
   .nav-wa{display:none}
+  .nav-srv-mob{display:inline-block}
 }
 @media (max-width:640px){
   .cats{grid-template-columns:repeat(2,1fr)}
@@ -492,3 +500,4 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opa
 .srv-consig-side .btn{align-self:flex-start}
 @media (max-width:1100px){.srv-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.srv-grid{grid-template-columns:1fr}.srv-precio{white-space:normal}}
+@media (max-width:480px){.nav{gap:8px}.nav-actions{gap:6px}.brand{gap:8px}.brand-name{font-size:17px}.nav-srv-mob{padding:8px 11px;font-size:13px}}
