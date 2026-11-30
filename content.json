@@ -11,6 +11,8 @@
   },
   "barraSuperior": [
     "Recibimos tu placa en parte de pago",
+    "Limpieza y pasta térmica desde $15.000",
+    "Vendemos tu placa en consignación",
     "Probadas antes de entregar",
     "Efectivo o transferencia",
     "Entrega en mano en Tucumán",
@@ -815,5 +817,51 @@
       "precioAnterior": 0,
       "nota": ""
     }
-  ]
+  ],
+  "servicios": {
+    "etiqueta": "Servicio técnico",
+    "titulo": "Tu placa fresca y silenciosa otra vez.",
+    "bajada": "Con los años el polvo y la pasta seca levantan la temperatura y el ruido. Lo dejamos como nuevo. Consultá por WhatsApp y coordinamos.",
+    "items": [
+      {
+        "tipo": "Placa de video",
+        "titulo": "Mantenimiento con limpieza",
+        "texto": "Desarme y limpieza completa de disipador y ventiladores.",
+        "precio": "$30.000 – $45.000",
+        "nota": "según la placa"
+      },
+      {
+        "tipo": "Placa de video",
+        "titulo": "Cambio de pasta térmica",
+        "texto": "Pasta nueva para bajar temperaturas.",
+        "precio": "$15.000",
+        "nota": ""
+      },
+      {
+        "tipo": "PC",
+        "titulo": "Limpieza completa de PC",
+        "texto": "Gabinete, filtros, ventiladores y componentes sin polvo.",
+        "precio": "$30.000 – $50.000",
+        "nota": "según el equipo"
+      },
+      {
+        "tipo": "Procesador",
+        "titulo": "Cambio de pasta térmica",
+        "texto": "Pasta nueva en el procesador para que trabaje más fresco.",
+        "precio": "$15.000",
+        "nota": ""
+      }
+    ],
+    "consignacion": {
+      "etiqueta": "Consignación",
+      "titulo": "Vendemos tu placa por vos",
+      "texto": "Nos dejás tu placa, la probamos y la publicamos en la web, Instagram y Facebook. Cuando se vende, te pagamos. Vos no tenés que atender a nadie.",
+      "lista": [
+        "La probamos antes de publicarla",
+        "Publicada en web, Instagram y Facebook",
+        "Cobrás cuando se vende"
+      ],
+      "boton": "Quiero dejar mi placa"
+    }
+  }
 }
