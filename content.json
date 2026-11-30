@@ -825,8 +825,8 @@
     "items": [
       {
         "tipo": "Placa de video",
-        "titulo": "Mantenimiento con limpieza",
-        "texto": "Desarme y limpieza completa de disipador y ventiladores.",
+        "titulo": "Limpieza + pasta térmica",
+        "texto": "Mantenimiento completo: desarme, limpieza de disipador y ventiladores y cambio de pasta térmica.",
         "precio": "$30.000 – $45.000",
         "nota": "según la placa"
       },
