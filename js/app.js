@@ -110,6 +110,18 @@ function pintarTextos(){
     return '<div class="perk reveal" style="transition-delay:' + i * 80 + 'ms"><span class="perk-ic">' + esc(b.icono) + '</span><div><b>' + esc(b.titulo) + '</b><p>' + esc(b.texto) + '</p></div></div>';
   }).join('');
   $('#vender-lista').innerHTML = ((C.vender && C.vender.lista) || []).map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('');
+  var sv = C.servicios || {};
+  $('#srv-grid').innerHTML = (sv.items || []).map(function(it, i){
+    var msg = 'Hola CRIPTA! Quería consultar por el servicio: ' + it.titulo + ' (' + it.tipo + ').';
+    return '<li class="step srv reveal" style="transition-delay:' + i * 90 + 'ms"><span class="srv-tag">' + esc(it.tipo) + '</span><b>' + esc(it.titulo) + '</b><p>' + esc(it.texto) + '</p>' +
+      '<div class="srv-foot"><div><span class="srv-precio">' + esc(it.precio) + '</span>' + (it.nota ? '<small>' + esc(it.nota) + '</small>' : '') + '</div>' +
+      '<a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="' + esc(linkWA(msg)) + '">Consultar</a></div></li>';
+  }).join('');
+  var cs = sv.consignacion;
+  $('#srv-consig').hidden = !cs;
+  if (cs) $('#srv-consig').innerHTML = '<div class="sell-copy"><p class="eyebrow">' + esc(cs.etiqueta) + '</p><h3 class="h2 srv-h3">' + esc(cs.titulo) + '</h3><p class="muted">' + esc(cs.texto) + '</p></div>' +
+    '<div class="srv-consig-side"><ul class="checks">' + (cs.lista || []).map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
+    '<a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(linkWA('Hola CRIPTA! Quiero dejar mi placa en consignación. Es una: ')) + '">' + esc(cs.boton || 'Consultar') + '</a></div>';
   $('#pasos').innerHTML = (C.pasos || []).map(function(p, i){
     return '<li class="step reveal" style="transition-delay:' + i * 90 + 'ms"><span class="num">' + String(i + 1).padStart(2, '0') + '</span><b>' + esc(p.titulo) + '</b><p>' + esc(p.texto) + '</p></li>';
   }).join('');
