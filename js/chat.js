@@ -80,8 +80,16 @@
       mensajes.push({ role: 'user', content: txt });
       send.disabled = true;
       var esc = el('div', 'cb-typing', 'escribiendo…'); log.appendChild(esc); log.scrollTop = log.scrollHeight;
-      fetch(url + '/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ session: sesion, messages: mensajes }) })
-        .then(function(r){ return r.json(); })
+      var cuerpo = JSON.stringify({ session: sesion, messages: mensajes });
+      function pedir(intento){
+        return fetch(url + '/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: cuerpo })
+          .then(function(r){ if (!r.ok && r.status !== 429) throw new Error(r.status); return r.json(); })
+          .catch(function(err){
+            if (intento >= 3) throw err;
+            return new Promise(function(ok){ setTimeout(ok, 2500 * intento); }).then(function(){ return pedir(intento + 1); });
+          });
+      }
+      pedir(1)
         .then(function(d){
           esc.remove();
           var rep = d.reply || 'No te entendí, ¿me lo repetís?';
@@ -95,6 +103,7 @@
         })
         .catch(function(){
           esc.remove();
+          mensajes.pop();
           burbuja('Ahora no puedo responder. Escribile directo a Juan por WhatsApp desde el botón verde 🙏', 'bot');
         })
         .then(function(){ send.disabled = false; input.focus(); });
