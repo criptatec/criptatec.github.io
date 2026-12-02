@@ -623,6 +623,21 @@
       "nota": ""
     },
     {
+      "id": "evga-rtx-3060-12gb",
+      "marca": "EVGA",
+      "modelo": "RTX 3060 12GB",
+      "categoria": "gpu",
+      "memoria": "12 GB",
+      "uso": "1080p",
+      "precio": 510000,
+      "foto": "img/evga-rtx-3060-12gb.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": ""
+    },
+    {
       "id": "asus-rtx-3070-tuf-gaming",
       "marca": "ASUS",
       "modelo": "RTX 3070 TUF Gaming",
@@ -631,7 +646,7 @@
       "uso": "1440p",
       "precio": 530000,
       "foto": "img/asus-rtx-3070-tuf-gaming.webp",
-      "estado": "disponible",
+      "estado": "vendida",
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
