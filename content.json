@@ -56,8 +56,8 @@
     },
     {
       "icono": "✆",
-      "titulo": "Te atiende una persona",
-      "texto": "Sin bots: hablás directo por WhatsApp."
+      "titulo": "Respuesta al toque",
+      "texto": "Te responde un asistente al instante y Juan sigue por WhatsApp."
     },
     {
       "icono": "⌖",
@@ -143,21 +143,6 @@
     "img/ig/ig8.png"
   ],
   "productos": [
-    {
-      "id": "sony-ps5-con-lectora",
-      "marca": "SONY",
-      "modelo": "PS5 con lectora (GTA 6 + 7 juegos)",
-      "categoria": "consola",
-      "memoria": "Con lectora · 1 joystick · GTA 6 + 7 juegos",
-      "uso": "Acepta permutas",
-      "precio": 1300000,
-      "foto": "img/sony-ps5-lectora.webp",
-      "estado": "disponible",
-      "destacada": true,
-      "oferta": false,
-      "precioAnterior": 0,
-      "nota": "PS5 con lectora de discos, 1 joystick (con funda camuflada) y cable. Incluye GTA 6, Resident Evil 4 Gold Edition (PS5), Days Gone, Horizon Zero Dawn, inFamous Second Son, Far Cry Primal, Need for Speed y FIFA 20 (PS4, compatibles con PS5), más un par de juegos digitales. Recibimos permutas."
-    },
     {
       "id": "apple-iphone-14-pro-128gb",
       "marca": "APPLE",
