@@ -56,8 +56,8 @@
     },
     {
       "icono": "✆",
-      "titulo": "Te atiende una persona",
-      "texto": "Sin bots: hablás directo por WhatsApp."
+      "titulo": "Respuesta al toque",
+      "texto": "Te responde un asistente al instante y Juan sigue por WhatsApp."
     },
     {
       "icono": "⌖",
@@ -151,7 +151,7 @@
       "memoria": "Con lectora · 1 joystick · GTA 6 + 7 juegos",
       "uso": "Acepta permutas",
       "precio": 1300000,
-      "foto": "img/sony-ps5-lectora.svg",
+      "foto": "img/sony-ps5-lectora.webp",
       "estado": "disponible",
       "destacada": true,
       "oferta": false,
