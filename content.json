@@ -144,6 +144,36 @@
   ],
   "productos": [
     {
+      "id": "asus-rog-strix-gtx-1060-6gb-sin-caja",
+      "marca": "ASUS",
+      "modelo": "ROG Strix GTX 1060 6GB (sin caja)",
+      "categoria": "gpu",
+      "memoria": "6 GB",
+      "uso": "1080p",
+      "precio": 260000,
+      "foto": "img/asus-rog-strix-gtx-1060-6gb-sin-caja.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": ""
+    },
+    {
+      "id": "asus-rog-strix-gtx-1080-ti-11gb-sin-caja",
+      "marca": "ASUS",
+      "modelo": "ROG Strix GTX 1080 Ti 11GB (sin caja)",
+      "categoria": "gpu",
+      "memoria": "11 GB",
+      "uso": "1440p",
+      "precio": 450000,
+      "foto": "img/asus-rog-strix-gtx-1080-ti-11gb-sin-caja.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": ""
+    },
+    {
       "id": "samsung-galaxy-s23-256gb-verde",
       "marca": "SAMSUNG",
       "modelo": "Galaxy S23 256GB verde",
