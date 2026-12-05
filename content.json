@@ -326,7 +326,7 @@
     {
       "id": "sapphire-pulse-rx-580-8gb",
       "marca": "SAPPHIRE",
-      "modelo": "Pulse RX 580 8GB",
+      "modelo": "Pulse RX 580 8GB (en caja)",
       "categoria": "gpu",
       "memoria": "8 GB",
       "uso": "1080p",
@@ -336,7 +336,7 @@
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
-      "nota": ""
+      "nota": "Con su caja original."
     },
     {
       "id": "gigabyte-rtx-3080-ti-eagle",
@@ -347,7 +347,7 @@
       "uso": "4K",
       "precio": 850000,
       "foto": "img/gigabyte-rtx-3080-ti-eagle.webp",
-      "estado": "disponible",
+      "estado": "vendida",
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
@@ -371,7 +371,7 @@
     {
       "id": "pny-rtx-3090",
       "marca": "PNY",
-      "modelo": "RTX 3090",
+      "modelo": "RTX 3090 (en caja)",
       "categoria": "gpu",
       "memoria": "24 GB",
       "uso": "4K",
@@ -381,7 +381,7 @@
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
-      "nota": ""
+      "nota": "Con su caja original."
     },
     {
       "id": "xiaomi-17t-512gb-gris",
@@ -746,7 +746,7 @@
     {
       "id": "evga-rtx-3060-12gb",
       "marca": "EVGA",
-      "modelo": "RTX 3060 12GB",
+      "modelo": "RTX 3060 12GB (en caja)",
       "categoria": "gpu",
       "memoria": "12 GB",
       "uso": "1080p",
@@ -756,7 +756,7 @@
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
-      "nota": ""
+      "nota": "Con su caja original."
     },
     {
       "id": "asus-rtx-3070-tuf-gaming",
@@ -776,7 +776,7 @@
     {
       "id": "msi-rx-6900-xt-gaming-x-trio",
       "marca": "MSI",
-      "modelo": "RX 6900 XT Gaming X Trio",
+      "modelo": "RX 6900 XT Gaming X Trio (en caja)",
       "categoria": "gpu",
       "memoria": "16 GB",
       "uso": "1440p",
@@ -786,7 +786,7 @@
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
-      "nota": ""
+      "nota": "Con su caja original."
     },
     {
       "id": "zotac-rtx-5060-twin-edge-oc-2-fans",
