@@ -144,6 +144,36 @@
   ],
   "productos": [
     {
+      "id": "evga-rtx-3080-ti-ftw3-ultra-en-caja",
+      "marca": "EVGA",
+      "modelo": "RTX 3080 Ti FTW3 Ultra (en caja)",
+      "categoria": "gpu",
+      "memoria": "12 GB",
+      "uso": "4K",
+      "precio": 900000,
+      "foto": "img/evga-rtx-3080-ti-ftw3-ultra-en-caja.webp",
+      "estado": "disponible",
+      "destacada": true,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Con su caja original."
+    },
+    {
+      "id": "pc-i5-7600k-gtx-1060",
+      "marca": "PC",
+      "modelo": "PC i5 7600K + GTX 1060 6GB",
+      "categoria": "pc",
+      "memoria": "16 GB RAM · SSD 240GB + HDD 1TB",
+      "uso": "Acepta permutas",
+      "precio": 850000,
+      "foto": "img/pc-i5-7600k-gtx-1060.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Intel Core i5 7600K · Mother MSI Z270 Gaming Plus · RAM DDR4 2x8GB 3000 MHz G.Skill · Placa de video ASUS ROG Strix GTX 1060 6GB · Fuente EVGA 600W 80 Plus Bronze · SSD Kingston 240GB + HDD Western Digital 1TB · Gabinete Sentey K20 con coolers RGB. Recibimos permutas."
+    },
+    {
       "id": "asus-rog-strix-gtx-1060-6gb-sin-caja",
       "marca": "ASUS",
       "modelo": "ROG Strix GTX 1060 6GB (sin caja)",
@@ -176,7 +206,7 @@
     {
       "id": "samsung-galaxy-s23-256gb-verde",
       "marca": "SAMSUNG",
-      "modelo": "Galaxy S23 256GB verde",
+      "modelo": "Galaxy S23 256GB verde (en caja)",
       "categoria": "celular",
       "memoria": "256 GB · 8 GB RAM",
       "uso": "Acepta permutas",
@@ -186,7 +216,7 @@
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
-      "nota": "Color verde, 256 GB. Recibimos permutas."
+      "nota": "Color verde, 256 GB, con su caja. Recibimos permutas."
     },
     {
       "id": "msi-rtx-3060-ti-gaming-sin-caja",
@@ -750,7 +780,7 @@
       "categoria": "gpu",
       "memoria": "16 GB",
       "uso": "1440p",
-      "precio": 800000,
+      "precio": 900000,
       "foto": "img/msi-rx-6900-xt-gaming-x-trio.webp",
       "estado": "disponible",
       "destacada": false,
