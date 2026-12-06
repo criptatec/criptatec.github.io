@@ -208,15 +208,15 @@
       "marca": "APPLE",
       "modelo": "iPhone 14 Pro Max 256GB plata",
       "categoria": "celular",
-      "memoria": "256 GB",
+      "memoria": "256 GB · Batería 90%",
       "uso": "Sin detalles · Acepta permutas",
-      "precio": 0,
+      "precio": 960000,
       "foto": "img/apple-iphone-14-pro-max-256gb.webp",
       "estado": "disponible",
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
-      "nota": "Color plata, 256 GB, impecable: sin detalles (ver fotos). Recibimos permutas."
+      "nota": "Color plata, 256 GB, condición de batería 90%. Impecable: sin detalles (ver fotos). Recibimos permutas."
     },
     {
       "id": "samsung-galaxy-s23-256gb-verde",
