@@ -159,6 +159,21 @@
       "nota": "Detalles: el RGB no funciona y da video solo por DisplayPort (el HDMI no anda)."
     },
     {
+      "id": "sapphire-nitro-rx-5700-xt-en-caja",
+      "marca": "SAPPHIRE",
+      "modelo": "Nitro+ RX 5700 XT (en caja)",
+      "categoria": "gpu",
+      "memoria": "8 GB",
+      "uso": "1440p",
+      "precio": 380000,
+      "foto": "img/sapphire-nitro-rx-5700-xt-en-caja.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Con su caja original."
+    },
+    {
       "id": "evga-rtx-3080-ti-ftw3-ultra-en-caja",
       "marca": "EVGA",
       "modelo": "RTX 3080 Ti FTW3 Ultra (en caja)",
