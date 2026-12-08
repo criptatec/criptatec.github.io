@@ -125,6 +125,12 @@ function pintarTextos(){
   $('#pasos').innerHTML = (C.pasos || []).map(function(p, i){
     return '<li class="step reveal" style="transition-delay:' + i * 90 + 'ms"><span class="num">' + String(i + 1).padStart(2, '0') + '</span><b>' + esc(p.titulo) + '</b><p>' + esc(p.texto) + '</p></li>';
   }).join('');
+  var pr = C.pruebas || {};
+  $('#pruebas').hidden = !(pr.items && pr.items.length);
+  $('#pruebas-lista').innerHTML = (pr.items || []).map(function(p, i){
+    return '<li class="step reveal" style="transition-delay:' + i * 90 + 'ms"><span class="num">' + String(i + 1).padStart(2, '0') + '</span><b>' + esc(p.titulo) + '</b><p>' + esc(p.texto) + '</p></li>';
+  }).join('');
+  [['#yt-foot', a.youtube], ['#tt-foot', a.tiktok]].forEach(function(x){ var el = $(x[0]); if (el && x[1]) { el.href = x[1]; el.hidden = false; } });
   $('#faq').innerHTML = (C.preguntas || []).map(function(f){
     return '<details class="reveal"><summary>' + esc(f.pregunta) + '</summary><p>' + esc(f.respuesta) + '</p></details>';
   }).join('');
@@ -547,6 +553,24 @@ $('#sell-form').addEventListener('submit', function(e){
   window.open(linkWA(msg), '_blank', 'noopener');
 });
 
+/* ---------- datos estructurados (Google) ---------- */
+function datosEstructurados(){
+  var base = 'https://criptatec.github.io/';
+  var items = disponibles().map(function(p, i){
+    var prod = { '@type': 'Product', name: (p.marca + ' ' + p.modelo).trim(), brand: { '@type': 'Brand', name: p.marca },
+      offers: { '@type': 'Offer', price: p.precio, priceCurrency: 'ARS', availability: 'https://schema.org/InStock', itemCondition: 'https://schema.org/UsedCondition', url: base + '#catalogo' } };
+    if (p.foto) prod.image = base + p.foto;
+    if (p.nota) prod.description = p.nota;
+    return { '@type': 'ListItem', position: i + 1, item: prod };
+  });
+  var faq = (C.preguntas || []).map(function(f){ return { '@type': 'Question', name: f.pregunta, acceptedAnswer: { '@type': 'Answer', text: f.respuesta } }; });
+  [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'Stock CRIPTA', itemListElement: items },
+   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq }].forEach(function(d){
+    if ((d.itemListElement || d.mainEntity).length === 0) return;
+    var s = document.createElement('script'); s.type = 'application/ld+json'; s.textContent = JSON.stringify(d); document.head.appendChild(s);
+  });
+}
+
 /* ---------- arranque ---------- */
 cargarContenido().then(function(c){
   C = c; pintarTextos(); observar();
@@ -554,6 +578,7 @@ cargarContenido().then(function(c){
 }).then(function(lista){
   STOCK = lista;
   armarCategorias(); armarTabs(); render(); armarDestacadas(); armarVendidas(); pintarCarrito(); observar();
+  try { datosEstructurados(); } catch (e) { console.error('[cripta] ld', e); }
   contar($('#stat-stock'), disponibles().length);
   contar($('#stat-vendidas'), STOCK.filter(function(p){ return p.estado === 'vendida'; }).length);
   var ig = Number((C.ajustes || {}).seguidoresInstagram) || 0;
