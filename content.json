@@ -1,14 +1,16 @@
 {
   "ajustes": {
     "whatsapp": "5493816260646",
-    "botUrl": "https://calendar-journalism-accent-motorcycle.trycloudflare.com",
+    "botUrl": "https://isle-fees-preferences-pgp.trycloudflare.com",
     "instagram": "cripta.tec",
     "seguidoresInstagram": 3340,
     "ciudad": "San Miguel de Tucumán",
     "planilla": "",
     "planillaEditar": "https://docs.google.com/spreadsheets/d/1gObbarnr_nPbGpy8alP3Kr-Ih-rLHUug4Gv4owiFza8/edit#gid=660304429",
     "mensajeWhatsApp": "Hola CRIPTA! Quería hacer una consulta.",
-    "planillaPausada": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3nGhB77rY89zWP4x0tQmtTPYkRR98hGmwIpm2UpabTTKGFTCcVeDa_nAmkCeIqU-Nt8VMdLsb-Nw6/pub?gid=660304429&single=true&output=csv"
+    "planillaPausada": "https://docs.google.com/spreadsheets/d/e/2PACX-1vR3nGhB77rY89zWP4x0tQmtTPYkRR98hGmwIpm2UpabTTKGFTCcVeDa_nAmkCeIqU-Nt8VMdLsb-Nw6/pub?gid=660304429&single=true&output=csv",
+    "youtube": "https://www.youtube.com/channel/UCtvwCwKK72gYbQ46u8yHIqQ",
+    "tiktok": "https://www.tiktok.com/@cripta546"
   },
   "barraSuperior": [
     "Recibimos tu placa en parte de pago",
@@ -1029,5 +1031,28 @@
       ],
       "boton": "Quiero dejar mi placa"
     }
+  },
+  "pruebas": {
+    "etiqueta": "Sin sorpresas",
+    "titulo": "Probala con nosotros antes de pagar",
+    "bajada": "Lo mismo que te recomendaríamos hacer con cualquier placa usada, lo hacés acá, frente a vos.",
+    "items": [
+      {
+        "titulo": "Que sea la que dice ser",
+        "texto": "Abrimos GPU-Z: modelo, chip y memoria tienen que coincidir con lo publicado."
+      },
+      {
+        "titulo": "Exigila al máximo",
+        "texto": "Prueba de estrés o un juego pesado: sin artefactos, cuelgues ni reinicios."
+      },
+      {
+        "titulo": "Temperaturas",
+        "texto": "Miramos cuánto calienta. Si le hace falta, la limpiamos y le cambiamos la pasta."
+      },
+      {
+        "titulo": "Todas las salidas",
+        "texto": "HDMI y DisplayPort. Si algo tiene un detalle, lo decimos en la publicación."
+      }
+    ]
   }
 }
