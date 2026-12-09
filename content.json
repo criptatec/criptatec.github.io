@@ -161,6 +161,21 @@
       "nota": "Color bordó, 256 GB, menos de 30 ciclos de carga, en su caja. Recibimos permutas por cosas de nuestro interés."
     },
     {
+      "id": "msi-rtx-2060-super-ventus-gp-oc-en-caja",
+      "marca": "MSI",
+      "modelo": "RTX 2060 Super Ventus GP OC (en caja)",
+      "categoria": "gpu",
+      "memoria": "8 GB",
+      "uso": "1080p",
+      "precio": 400000,
+      "foto": "img/msi-rtx-2060-super-ventus-gp-oc-en-caja.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": ""
+    },
+    {
       "id": "zotac-gtx-1660-super-twin-fan",
       "marca": "ZOTAC",
       "modelo": "GTX 1660 Super Twin Fan (sin caja)",
