@@ -178,6 +178,7 @@ var FICHAS = [
   [/1050\s*ti/i,       { arq:'NVIDIA Pascal', mem:'GDDR5 · 128-bit', tdp:75,  psu:300, tec:'G-Sync compatible · NVENC' }],
   [/1650\s*super/i,    { arq:'NVIDIA Turing', mem:'GDDR6 · 128-bit', tdp:100, psu:350, tec:'NVENC Turing' }],
   [/gtx\s*1650/i,      { arq:'NVIDIA Turing', mem:'GDDR5/6 · 128-bit', tdp:75, psu:300, tec:'NVENC' }],
+  [/1660\s*super/i,   { arq:'NVIDIA Turing', mem:'GDDR6 · 192-bit', tdp:125, psu:450, tec:'NVENC Turing' }],
   [/1660\s*ti/i,       { arq:'NVIDIA Turing', mem:'GDDR6 · 192-bit', tdp:120, psu:450, tec:'NVENC Turing' }],
   [/rx\s*5[78]0\b/i,   { arq:'AMD Polaris', mem:'GDDR5 · 256-bit', tdp:185, psu:500, tec:'FreeSync' }],
   [/5700\s*xt/i,       { arq:'AMD RDNA', mem:'GDDR6 · 256-bit', tdp:225, psu:600, tec:'FreeSync · Radeon Anti-Lag · FSR' }],
