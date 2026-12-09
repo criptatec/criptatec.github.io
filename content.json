@@ -146,6 +146,36 @@
   ],
   "productos": [
     {
+      "id": "apple-iphone-18-pro-256gb-bordo-2",
+      "marca": "APPLE",
+      "modelo": "iPhone 18 Pro 256GB bordó (en caja)",
+      "categoria": "celular",
+      "memoria": "256 GB · Menos de 30 ciclos",
+      "uso": "Acepta permutas",
+      "precio": 2320000,
+      "foto": "img/apple-iphone-18-pro-256gb-bordo-2.webp",
+      "estado": "disponible",
+      "destacada": true,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Color bordó, 256 GB, menos de 30 ciclos de carga, en su caja. Recibimos permutas por cosas de nuestro interés."
+    },
+    {
+      "id": "zotac-gtx-1660-super-twin-fan",
+      "marca": "ZOTAC",
+      "modelo": "GTX 1660 Super Twin Fan",
+      "categoria": "gpu",
+      "memoria": "6 GB",
+      "uso": "1080p",
+      "precio": 250000,
+      "foto": "img/zotac-gtx-1660-super-twin-fan.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": ""
+    },
+    {
       "id": "pny-rtx-3080-ti-xlr8",
       "marca": "PNY",
       "modelo": "RTX 3080 Ti XLR8",
