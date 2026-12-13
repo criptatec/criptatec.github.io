@@ -146,6 +146,36 @@
   ],
   "productos": [
     {
+      "id": "asus-vivobook-15-e510ka-en-caja",
+      "marca": "ASUS",
+      "modelo": "Notebook VivoBook 15 E510KA (en caja)",
+      "categoria": "notebook",
+      "memoria": "4 GB RAM · 128 GB",
+      "uso": "Estudio y oficina",
+      "precio": 320000,
+      "foto": "img/asus-vivobook-15-e510ka-en-caja.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Pantalla 15,6\", Intel Celeron N4500, 4 GB de RAM, 128 GB de almacenamiento, Windows 11. Con su caja."
+    },
+    {
+      "id": "geil-super-luce-tuf-16gb-2x8gb-3600",
+      "marca": "GEIL",
+      "modelo": "Super Luce TUF RGB 16GB (2x8GB) DDR4 3600",
+      "categoria": "ram",
+      "memoria": "DDR4 3600 MHz CL18",
+      "uso": "Gaming · RGB Aura Sync",
+      "precio": 250000,
+      "foto": "img/geil-super-luce-tuf-16gb-2x8gb-3600.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Kit dual channel 2x8GB, edición TUF Gaming Alliance, RGB compatible con Aura Sync. En su caja."
+    },
+    {
       "id": "apple-iphone-18-pro-256gb-bordo-2",
       "marca": "APPLE",
       "modelo": "iPhone 18 Pro 256GB bordó (en caja)",
