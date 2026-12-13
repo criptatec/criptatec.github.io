@@ -49,6 +49,7 @@ function categoria(marca, modelo, mem){
   if (/\bpc\b/.test(t)) return 'pc';
   if (/xbox|playstation|\bps[345]\b|nintendo|consola/.test(t)) return 'consola';
   if (/iphone|samsung|xiaomi|motorola|celular|tablet|ipad/.test(t)) return 'celular';
+  if (/notebook|laptop|vivobook|ideapad|zenbook/.test(t)) return 'notebook';
   if (/fuente|\bpsu\b/.test(t)) return 'fuente';
   if (/ddr/i.test(mem) || /memoria|ram\b/i.test(modelo)) return 'ram';
   return 'gpu';
@@ -230,6 +231,7 @@ var CATS = [
   ['todo','Todo',''],
   ['gpu','Placas de video','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="12" width="40" height="22" rx="3"/><circle cx="17" cy="23" r="6"/><circle cx="32" cy="23" r="6"/><path d="M10 34v5h18v-5"/></svg>'],
   ['ram','Memorias RAM','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="15" width="40" height="16" rx="2"/><path d="M10 20h5v6h-5zM21 20h5v6h-5zM32 20h5v6h-5zM4 31v4h40v-4M23 35v-4"/></svg>'],
+  ['notebook','Notebooks','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="9" y="9" width="30" height="21" rx="2"/><path d="M4 37h40l-3-7H7z"/></svg>'],
   ['pc','PCs armadas','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="12" y="4" width="24" height="40" rx="3"/><circle cx="24" cy="16" r="5"/><circle cx="24" cy="30" r="5"/><path d="M17 39h14"/></svg>'],
   ['fuente','Fuentes','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="10" width="38" height="28" rx="3"/><circle cx="20" cy="24" r="8"/><path d="m35 17-3 6h4l-3 6"/></svg>'],
   ['celular','Celulares y tablets','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 9h6"/><circle cx="24" cy="38" r="1.6" fill="currentColor"/></svg>'],
