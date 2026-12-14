@@ -146,6 +146,21 @@
   ],
   "productos": [
     {
+      "id": "gigabyte-rtx-5070-gaming-oc-12g-en-caja",
+      "marca": "GIGABYTE",
+      "modelo": "RTX 5070 Gaming OC 12G (en caja)",
+      "categoria": "gpu",
+      "memoria": "12 GB",
+      "uso": "1440p",
+      "precio": 1700000,
+      "foto": "img/gigabyte-rtx-5070-gaming-oc-12g-en-caja.webp",
+      "estado": "disponible",
+      "destacada": true,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Con su caja original."
+    },
+    {
       "id": "asrock-rx-6900-xt-phantom-gaming-oc-en-caja",
       "marca": "ASRock",
       "modelo": "RX 6900 XT Phantom Gaming OC (en caja)",
