@@ -146,6 +146,21 @@
   ],
   "productos": [
     {
+      "id": "vivo-s50-pro-mini-en-caja",
+      "marca": "VIVO",
+      "modelo": "S50 Pro mini blanco en caja",
+      "categoria": "celular",
+      "memoria": "Snapdragon 8 Gen 5 · 6,31\" AMOLED 120 Hz",
+      "uso": "En caja · Acepta permutas",
+      "precio": 1200000,
+      "foto": "img/vivo-s50-pro-mini-en-caja.webp",
+      "estado": "disponible",
+      "destacada": true,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Compacto de alta gama: Snapdragon 8 Gen 5, pantalla AMOLED 6,31\" 120 Hz, batería 6500 mAh con carga rápida 90 W, triple cámara con teleobjetivo periscópico. Color blanco, en caja. Tomamos permutas."
+    },
+    {
       "id": "gigabyte-rtx-5070-gaming-oc-12g-en-caja",
       "marca": "GIGABYTE",
       "modelo": "RTX 5070 Gaming OC 12G (en caja)",
