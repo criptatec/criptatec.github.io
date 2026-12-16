@@ -588,7 +588,7 @@ cargarContenido().then(function(c){
   if (ig) contar($('#stat-ig'), ig); else $('#stat-ig').parentNode.parentNode.hidden = true;
 }).catch(function(err){
   console.error('[cripta]', err);
-  $('#productos').innerHTML = '<div class="empty">No pudimos cargar el stock. <a target="_blank" rel="noopener" href="https://wa.me/5493816260646">Escribinos por WhatsApp</a>.</div>';
+  $('#productos').innerHTML = '<div class="empty">No pudimos cargar el stock. <a target="_blank" rel="noopener" href="https://wa.me/5493816394638">Escribinos por WhatsApp</a>.</div>';
 });
 
 })();
