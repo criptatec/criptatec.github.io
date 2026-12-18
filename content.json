@@ -326,6 +326,21 @@
       "nota": "Intel Core i5 7600K · Mother MSI Z270 Gaming Plus · RAM DDR4 2x8GB 3000 MHz G.Skill · Placa de video ASUS ROG Strix GTX 1060 6GB · Fuente EVGA 600W 80 Plus Bronze · SSD Kingston 240GB + HDD Western Digital 1TB · Gabinete Sentey K20 con coolers RGB. Recibimos permutas."
     },
     {
+      "id": "pc-ryzen-5-8400f-sin-placa-sin-fuente",
+      "marca": "PC",
+      "modelo": "PC Ryzen 5 8400F (sin placa de video y sin fuente)",
+      "categoria": "pc",
+      "memoria": "16 GB DDR5 · M.2 512GB + SSD 240GB",
+      "uso": "Acepta permutas",
+      "precio": 700000,
+      "foto": "img/pc7600x3d.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Procesador AMD Ryzen 5 8400F (AM5) · RAM 16GB DDR5 · M.2 512GB + SSD 240GB. Se entrega SIN placa de video y SIN fuente de poder (el 8400F no tiene video integrado: necesita una placa; tenemos placas en stock). Recibimos permutas."
+    },
+    {
       "id": "asus-rog-strix-gtx-1060-6gb-sin-caja",
       "marca": "ASUS",
       "modelo": "ROG Strix GTX 1060 6GB (sin caja)",
