@@ -146,6 +146,21 @@
   ],
   "productos": [
     {
+      "id": "vivo-x300-ultra-verde-en-caja",
+      "marca": "VIVO",
+      "modelo": "X300 Ultra 256GB verde en caja",
+      "categoria": "celular",
+      "memoria": "256 GB · 12 GB RAM",
+      "uso": "Completo en caja · Acepta permutas",
+      "precio": 2200000,
+      "foto": "img/vivo-x300-ultra-verde-en-caja.webp",
+      "estado": "disponible",
+      "destacada": true,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Color verde (Verde estepa), 256 GB de almacenamiento, 12 GB de RAM (24 GB con RAM extendida). Completo en su caja + 2 fundas. Snapdragon 8 Elite Gen 5, cámaras ZEISS de 200 MP, batería de 6600 mAh. Recibimos permutas."
+    },
+    {
       "id": "asus-gt-1030-2gb",
       "marca": "ASUS",
       "modelo": "GT 1030 2GB",
