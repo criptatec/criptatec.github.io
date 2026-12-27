@@ -176,6 +176,7 @@ function specs(p){
 /* Ficha técnica por modelo de chip (datos de fábrica de referencia) */
 var FICHAS = [
   [/rx\s*550\b/i,      { arq:'AMD Polaris', mem:'GDDR5 · 128-bit', tdp:50,  psu:400, tec:'FreeSync' }],
+  [/gt\s*1030/i,      { arq:'NVIDIA Pascal', mem:'GDDR5 · 64-bit', tdp:30,  psu:300, tec:'Bajo consumo · HDMI 4K' }],
   [/1050\s*ti/i,       { arq:'NVIDIA Pascal', mem:'GDDR5 · 128-bit', tdp:75,  psu:300, tec:'G-Sync compatible · NVENC' }],
   [/1650\s*super/i,    { arq:'NVIDIA Turing', mem:'GDDR6 · 128-bit', tdp:100, psu:350, tec:'NVENC Turing' }],
   [/gtx\s*1650/i,      { arq:'NVIDIA Turing', mem:'GDDR5/6 · 128-bit', tdp:75, psu:300, tec:'NVENC' }],
