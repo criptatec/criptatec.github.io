@@ -341,19 +341,34 @@
       "nota": "Con su caja original."
     },
     {
-      "id": "pc-i5-7600k-gtx-1060",
+      "id": "pc-i5-7600k-gtx-1660-super",
       "marca": "PC",
-      "modelo": "PC i5 7600K + GTX 1060 6GB",
+      "modelo": "PC i5 7600K + GTX 1660 Super 6GB",
       "categoria": "pc",
       "memoria": "16 GB RAM · SSD 240GB + HDD 1TB",
       "uso": "Acepta permutas",
-      "precio": 650000,
+      "precio": 620000,
       "foto": "img/pc-i5-7600k-gtx-1060.webp",
       "estado": "disponible",
       "destacada": false,
       "oferta": false,
       "precioAnterior": 0,
-      "nota": "Intel Core i5 7600K · Mother MSI Z270 Gaming Plus · RAM DDR4 2x8GB 3000 MHz G.Skill · Placa de video ASUS ROG Strix GTX 1060 6GB · Fuente EVGA 600W 80 Plus Bronze · SSD Kingston 240GB + HDD Western Digital 1TB · Gabinete Sentey K20 con coolers RGB. Recibimos permutas."
+      "nota": "Intel Core i5 7600K · Mother MSI Z270 Gaming Plus · RAM DDR4 2x8GB 3000 MHz G.Skill · Placa de video ZOTAC GTX 1660 Super 6GB Twin Fan · Fuente EVGA 600W 80 Plus Bronze · SSD Kingston 240GB + HDD Western Digital 1TB · Gabinete Sentey K20 con coolers RGB. Ideal para jugar en 1080p. Recibimos permutas."
+    },
+    {
+      "id": "pc-i5-7600k-gtx-1060",
+      "marca": "PC",
+      "modelo": "PC i5 7600K (sin placa de video)",
+      "categoria": "pc",
+      "memoria": "16 GB RAM · SSD 240GB + HDD 1TB",
+      "uso": "Acepta permutas",
+      "precio": 450000,
+      "foto": "img/pc-i5-7600k-gtx-1060.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Intel Core i5 7600K (con video integrado Intel HD 630) · Mother MSI Z270 Gaming Plus · RAM DDR4 2x8GB 3000 MHz G.Skill · Fuente EVGA 600W 80 Plus Bronze · SSD Kingston 240GB + HDD Western Digital 1TB · Gabinete Sentey K20 con coolers RGB. Se entrega SIN placa de video (también la tenemos con GTX 1660 Super a $620.000). Recibimos permutas."
     },
     {
       "id": "pc-ryzen-5-8400f-sin-placa-sin-fuente",
