@@ -176,6 +176,21 @@
       "nota": "Con ventilador (refrigeración activa). Salidas HDMI y DVI, no necesita conector de fuente."
     },
     {
+      "id": "evga-rtx-3050-xc-en-caja",
+      "marca": "EVGA",
+      "modelo": "RTX 3050 XC 8GB (en caja)",
+      "categoria": "gpu",
+      "memoria": "8 GB",
+      "uso": "1080p",
+      "precio": 420000,
+      "foto": "img/evga-rtx-3050-xc-en-caja.webp",
+      "estado": "disponible",
+      "destacada": false,
+      "oferta": false,
+      "precioAnterior": 0,
+      "nota": "Completa en caja"
+    },
+    {
       "id": "evga-rtx-2060-xc-sin-caja",
       "marca": "EVGA",
       "modelo": "RTX 2060 6GB (sin caja)",
