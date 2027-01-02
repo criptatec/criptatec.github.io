@@ -389,7 +389,7 @@ select{height:48px;padding:0 40px 0 14px;border-radius:12px;background:var(--car
   .res-filter{width:100%;justify-content:space-between}
   .res-lbl{display:none}
   .res-filter button{flex:1}
-  #orden{width:100%}
+  #orden,#presu{width:100%}
   .toolbar{position:static;backdrop-filter:none;background:none}
   .badges .pill{font-size:9.5px;padding:4px 6px}
   .badges{top:8px;left:8px;right:8px}
@@ -501,3 +501,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opa
 @media (max-width:1100px){.srv-grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:620px){.srv-grid{grid-template-columns:1fr}.srv-precio{white-space:normal}}
 @media (max-width:480px){.nav{gap:8px}.nav-actions{gap:6px}.brand{gap:8px}.brand-name{font-size:17px}.nav-srv-mob{padding:8px 11px;font-size:13px}}
+
+/* ---------- impresión 3D ---------- */
+.i3d-dib{display:block;width:100%;height:120px;margin-bottom:18px;padding:12px;border-radius:12px;background:var(--bg2);fill:none;stroke:var(--muted2);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.i3d-dib .a{stroke:var(--text)}
+.i3d-dib .f{stroke:var(--y);fill:var(--y-soft)}
+#i3d-pedido .srv-consig-side .btn{align-self:flex-end}
+@media (max-width:900px){#i3d-pedido .srv-consig-side .btn{align-self:flex-start}}
+@media (max-width:620px){#i3d-grid{grid-template-columns:1fr 1fr;gap:10px}#i3d-grid .step{padding:14px 12px}#i3d-grid .step b{font-size:14px;overflow-wrap:break-word}#i3d-grid .step p{font-size:13px}#i3d-grid .srv-tag{font-size:9.5px;letter-spacing:.06em;padding:4px 8px;margin-bottom:10px}.i3d-dib{height:88px;margin-bottom:12px}#i3d-grid .btn{padding:0 10px}}
