@@ -92,6 +92,18 @@ function cargarStock(){
     .catch(function(){ clearTimeout(corte); return C.productos || []; });
 }
 
+/* dibujos de la sección de impresión 3D */
+var DIB3D = {
+  soporte:'<path class="a" d="M14 24h84v20H14z"/><circle cx="36" cy="34" r="7"/><circle cx="62" cy="34" r="7"/><path class="f" d="M80 44h10v28H80z"/><path class="f" d="M70 72h30v7H70z"/><path d="M80 52h10M80 58h10M80 64h10M8 16v66M8 82h104"/>',
+  exhibidor:'<path class="a" d="M24 14h72v34H24z"/><circle cx="44" cy="31" r="10"/><circle cx="76" cy="31" r="10"/><path class="f" d="M34 48h8v18h36V48h8v26H34z"/><path class="f" d="M22 74h76v7H22z"/>',
+  ducto:'<path class="f" d="M20 18h80L82 56H38z"/><path class="a" d="M38 56h44v22H38z"/><circle cx="60" cy="67" r="7"/><path d="M36 10v-4M60 10v-4M84 10v-4M50 28l4 18M70 28l-4 18"/>',
+  tapas:'<path class="a" d="M14 20h40v22H14zM66 20h40v22H66z"/><path d="M22 28h24v6H22zM74 28h24v6H74z"/><path class="f" d="M18 56h32v10H18zM70 56h32v10H70z"/><path d="M28 66v10h12V66M80 66v10h12V66"/>',
+  auricular:'<path class="f" d="M55 26h10v48H55zM38 74h44v7H38zM44 20h32v8H44z"/><path class="a" d="M34 52V40a26 26 0 0 1 52 0v12"/><path class="a" d="M28 46h10v22H28zM82 46h10v22H82z"/>',
+  joystick:'<path class="a" d="M42 16h36a14 14 0 0 1 14 12l4 18a7 7 0 0 1-13 5l-6-9H43l-6 9a7 7 0 0 1-13-5l4-18a14 14 0 0 1 14-12Z"/><path d="M44 24v10M39 29h10"/><circle cx="74" cy="26" r="2"/><circle cx="80" cy="32" r="2"/><path class="f" d="M40 54h40l8 20H32zM26 74h68v7H26z"/>',
+  cables:'<path d="M28 8v74M44 8v74M60 8v74M76 8v74M92 8v74"/><path class="f" d="M18 26h84v12H18zM18 54h84v12H18z"/><path class="a" d="M25 32h6M41 32h6M57 32h6M73 32h6M89 32h6M25 60h6M41 60h6M57 60h6M73 60h6M89 60h6"/>',
+  celular:'<path class="a" d="M46 8h32l6 54H52z"/><path d="M60 14h8"/><path class="f" d="M36 62h56v8H36zM30 74h66v7H30zM36 62l-8-24h7l10 24z"/><path d="M68 70c0 14 16 6 28 14"/>'
+};
+
 /* ---------- textos ---------- */
 function pintarTextos(){
   $$('[data-t]').forEach(function(el){ var v = get(C, el.getAttribute('data-t')); if (v != null) el.textContent = v; });
@@ -123,6 +135,19 @@ function pintarTextos(){
   if (cs) $('#srv-consig').innerHTML = '<div class="sell-copy"><p class="eyebrow">' + esc(cs.etiqueta) + '</p><h3 class="h2 srv-h3">' + esc(cs.titulo) + '</h3><p class="muted">' + esc(cs.texto) + '</p></div>' +
     '<div class="srv-consig-side"><ul class="checks">' + (cs.lista || []).map(function(t){ return '<li>' + esc(t) + '</li>'; }).join('') + '</ul>' +
     '<a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(linkWA('Hola CRIPTA! Quiero dejar mi placa en consignación. Es una: ')) + '">' + esc(cs.boton || 'Consultar') + '</a></div>';
+  var i3 = C.impresion3d || {}, hay3d = !!(i3.items && i3.items.length);
+  $('#impresion-3d').hidden = !hay3d;
+  $$('a[href="#impresion-3d"]').forEach(function(el){ el.hidden = !hay3d; });
+  $('#i3d-grid').innerHTML = (i3.items || []).map(function(it, i){
+    var msg = 'Hola CRIPTA! Me interesa esta impresión 3D cuando esté lista: ' + it.titulo + '.';
+    return '<li class="step srv i3d reveal" style="transition-delay:' + (i % 4) * 90 + 'ms"><svg class="i3d-dib" viewBox="0 0 120 90" aria-hidden="true">' + (DIB3D[it.icono] || '') + '</svg>' +
+      '<span class="srv-tag">' + esc(it.tipo) + '</span><b>' + esc(it.titulo) + '</b><p>' + esc(it.texto) + '</p>' +
+      '<div class="srv-foot"><a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="' + esc(linkWA(msg)) + '">Me interesa</a></div></li>';
+  }).join('');
+  var ped = i3.pedido;
+  $('#i3d-pedido').hidden = !ped;
+  if (ped) $('#i3d-pedido').innerHTML = '<div class="sell-copy"><p class="eyebrow">' + esc(ped.etiqueta) + '</p><h3 class="h2 srv-h3">' + esc(ped.titulo) + '</h3><p class="muted">' + esc(ped.texto) + '</p></div>' +
+    '<div class="srv-consig-side"><a class="btn btn-primary" target="_blank" rel="noopener" href="' + esc(linkWA('Hola CRIPTA! Tengo una idea para imprimir en 3D: ')) + '">' + esc(ped.boton) + '</a></div>';
   $('#pasos').innerHTML = (C.pasos || []).map(function(p, i){
     return '<li class="step reveal" style="transition-delay:' + i * 90 + 'ms"><span class="num">' + String(i + 1).padStart(2, '0') + '</span><b>' + esc(p.titulo) + '</b><p>' + esc(p.texto) + '</p></li>';
   }).join('');
@@ -240,7 +265,7 @@ var CATS = [
   ['celular','Celulares y tablets','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="14" y="4" width="20" height="40" rx="4"/><path d="M21 9h6"/><circle cx="24" cy="38" r="1.6" fill="currentColor"/></svg>'],
   ['consola','Consolas','<svg class="cat-ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 14h20a9 9 0 0 1 9 9l1 7a5 5 0 0 1-9 3l-3-4H16l-3 4a5 5 0 0 1-9-3l1-7a9 9 0 0 1 9-9Z"/><path d="M14 20v6M11 23h6"/><circle cx="32" cy="21" r="1.5" fill="currentColor"/><circle cx="35" cy="25" r="1.5" fill="currentColor"/></svg>']
 ];
-var estado = { cat:'todo', q:'', orden:'asc', res:'' };
+var estado = { cat:'todo', q:'', orden:'asc', res:'', presu:'' };
 
 function armarCategorias(){
   var html = '';
@@ -277,6 +302,10 @@ function render(){
   var lista = disponibles().filter(function(p){
     if (estado.cat !== 'todo' && p.categoria !== estado.cat) return false;
     if (estado.res && !(p.categoria === 'gpu' && p.uso === estado.res)) return false;
+    if (estado.presu) {
+      var lim = estado.presu.split('-');
+      if (!p.precio || p.precio < Number(lim[0]) || (lim[1] && p.precio > Number(lim[1]))) return false;
+    }
     return !estado.q || (p.marca + ' ' + p.modelo + ' ' + p.memoria).toLowerCase().indexOf(estado.q) >= 0;
   });
   var cmp = { asc:function(a,b){ return a.precio - b.precio; }, desc:function(a,b){ return b.precio - a.precio; }, mem:function(a,b){ return memNum(b) - memNum(a) || a.precio - b.precio; } }[estado.orden];
@@ -545,6 +574,7 @@ $$('a', links).forEach(function(a){ a.addEventListener('click', function(){ link
 /* ---------- filtros ---------- */
 $('#q').oninput = function(e){ estado.q = e.target.value.trim().toLowerCase(); render(); };
 $('#orden').onchange = function(e){ estado.orden = e.target.value; render(); };
+$('#presu').onchange = function(e){ estado.presu = e.target.value; render(); };
 $$('#res button').forEach(function(b){
   b.setAttribute('aria-pressed', b.dataset.res === '');
   b.onclick = function(){ estado.res = b.dataset.res; $$('#res button').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); render(); };
