@@ -195,11 +195,13 @@ var FICHAS = [
   [/3080\s*ti/i,       { arq:'NVIDIA Ampere', mem:'GDDR6X · 384-bit', tdp:350, psu:750, tec:'Ray tracing · DLSS' }],
   [/rtx\s*3080/i,      { arq:'NVIDIA Ampere', mem:'GDDR6X · 320-bit', tdp:320, psu:750, tec:'Ray tracing · DLSS' }],
   [/rtx\s*3090/i,      { arq:'NVIDIA Ampere', mem:'GDDR6X · 384-bit', tdp:350, psu:750, tec:'Ray tracing · DLSS · NVLink' }],
+  [/4060\s*ti/i,       { arq:'NVIDIA Ada Lovelace', mem:'GDDR6 · 128-bit', tdp:160, psu:550, tec:'Ray tracing · DLSS 3' }],
   [/rtx\s*5060/i,      { arq:'NVIDIA Blackwell', mem:'GDDR7 · 128-bit', tdp:145, psu:550, tec:'Ray tracing · DLSS 4' }],
   [/rtx\s*5070/i,      { arq:'NVIDIA Blackwell', mem:'GDDR7 · 192-bit', tdp:250, psu:650, tec:'Ray tracing · DLSS 4' }],
   [/6700\s*xt/i,       { arq:'AMD RDNA 2', mem:'GDDR6 · 192-bit', tdp:230, psu:650, tec:'Ray tracing · FSR · Infinity Cache' }],
   [/6800\s*xt/i,       { arq:'AMD RDNA 2', mem:'GDDR6 · 256-bit', tdp:300, psu:750, tec:'Ray tracing · FSR · Infinity Cache' }],
   [/6900\s*xt/i,       { arq:'AMD RDNA 2', mem:'GDDR6 · 256-bit', tdp:300, psu:850, tec:'Ray tracing · FSR · Infinity Cache' }],
+  [/9070\s*gre/i,      { arq:'AMD RDNA 4', mem:'GDDR6 · 192-bit', tdp:220, psu:650, tec:'Ray tracing · FSR 4' }],
   [/9070\s*xt/i,       { arq:'AMD RDNA 4', mem:'GDDR6 · 256-bit', tdp:304, psu:750, tec:'Ray tracing · FSR 4' }]
 ];
 var IDEAL = {
